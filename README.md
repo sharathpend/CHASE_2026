@@ -6,8 +6,9 @@ This work is supported in part by the National Science Foundation (NSF) Award No
 
 ## Citation
 
-DOI: ```10.1145/3787109.3815283```
+**DOI**: ```10.1145/3787109.3815283```
 
+**BibTeX**:
 ```bibtex
 @inproceedings{10.1145/3787109.3815283,
 author = {Magesh, Rahul and Srivastava, Amisha and Pendyala, Sharath and Miftah, Samit Shahnawaz and Aysu, Aydin and Basu, Kanad},
