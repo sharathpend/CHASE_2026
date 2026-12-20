@@ -1,8 +1,31 @@
 # Microelectronics Systems Education - CHASE: A Cloud-Native Platform for Hardware Security Education
-[Published at GLS-VLSI 2026.](https://dl.acm.org/doi/full/10.1145/3787109.3815283)
+[Published at GLS-VLSI 2026.](doi.org/10.1145/3787109.3815283)
 
-## Acknowledgements
+## Acknowledgement
 This work is supported in part by the National Science Foundation (NSF) Award No. 2413049 and 253775.
+
+## Citation
+
+DOI: ```10.1145/3787109.3815283```
+
+```bibtex
+@inproceedings{10.1145/3787109.3815283,
+author = {Magesh, Rahul and Srivastava, Amisha and Pendyala, Sharath and Miftah, Samit Shahnawaz and Aysu, Aydin and Basu, Kanad},
+title = {Microelectronics Systems Education - CHASE: A Cloud-Native Platform for Hardware Security},
+year = {2026},
+isbn = {9798400724312},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3787109.3815283},
+doi = {10.1145/3787109.3815283},
+booktitle = {Proceedings of the Great Lakes Symposium on VLSI 2026},
+pages = {685–692},
+numpages = {8},
+keywords = {Hardware Security, Side-Channel Analysis, Fault Injection, Physical Unclonable Functions, Hardware Trojans, Logic Locking},
+location = {Canandaigua, NY, USA},
+series = {GLSVLSI '26}
+}
+```
 
 ## Contact
 
