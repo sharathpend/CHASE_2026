@@ -1,5 +1,5 @@
 # Microelectronics Systems Education - CHASE: A Cloud-Native Platform for Hardware Security Education
-[Published at GLS-VLSI 2026.](doi.org/10.1145/3787109.3815283)
+[Published at GLS-VLSI 2026.](https://doi.org/10.1145/3787109.3815283)
 
 ## Acknowledgement
 This work is supported in part by the National Science Foundation (NSF) Award No. 2413049 and 253775.
